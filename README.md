@@ -4,6 +4,26 @@
 
 ## 安装
 
+### 让 AI 帮你装
+
+把下面这段整段发给你的 AI 编程助手：
+
+```text
+帮我安装 model-dispatch 这个 skill，仓库：https://github.com/yishisanren/model-dispatch
+
+1. 按你当前所在的工具选目录（看本次会话，不要按电脑上装了哪些命令来猜）：
+   - Claude Code：~/.claude/skills/model-dispatch
+   - Codex、DeepSeek Harness（dsh）、其他工具或拿不准：~/.agents/skills/model-dispatch
+2. 目标目录不存在：用 git clone 把仓库拉到该目录。
+   目录已存在且是这个仓库的副本：用 git pull --ff-only 更新。
+   其他情况（不是这个仓库、有本地改动、更新失败）：停下告诉我，不要删除或覆盖。
+3. 写入或联网被拦时，向我申请权限。不要改装到别的目录。
+4. 装完确认目标目录里有 SKILL.md、references/、scripts/，告诉我实际安装路径和提交号。没做成就照实说，附错误原文。
+5. 只做安装，不改仓库文件和我的其他配置，现在不要检测模型。最后提醒我新开一个会话，说「检测一下我有哪些模型」。
+```
+
+### 手动安装
+
 用 git（以后 `git pull` 就能更新）：
 
 ```sh
@@ -40,3 +60,7 @@ Claude Code 把目标路径换成 `~/.claude/skills/model-dispatch`。
 换了模型说一句「重新检测一下模型」；超过 14 天也会自动重测。
 
 需要 Python 3.8 以上。第三方通道的数据边界请按公司规定填进花名册。手上只有一家模型时，支付、安全、数据丢失这类高风险改动需要人看过 diff 才算完成。
+
+## 许可证
+
+[MIT](LICENSE)
